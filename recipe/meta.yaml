@@ -3,7 +3,7 @@
 
 package:
   name: r-ncmisc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 125faea8800c1eb715b31ebd9f78f7ebcfff9062252ef4c2a1374672776695c0
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
